@@ -1,0 +1,10 @@
+AULA VIVA — PROTOTIP DE WEB 03.1
+
+1. Descomprimeix el ZIP complet.
+2. Obre index.html amb Chrome. Mantén les carpetes recursos i versions al mateix lloc.
+3. Els enllaços de descàrrega apunten als fitxers inclosos.
+
+Per publicar a GitHub Pages: puja el contingut de la carpeta a un repositori públic, activa Pages des de la branca principal i l'arrel. No cal servidor ni base de dades.
+Per actualitzar: afegeix els nous arxius a versions/ i edita index.html (enllaços, versió actual i historial). No és automàtic.
+
+La guia és de la versió 3.5.49.1. No s'ha inclòs el videotutorial antic per evitar confusions. No hi ha formulari públic ni analítica. Abans de publicar, revisa les captures per confirmar que es poden compartir públicament i decideix el canal de suggeriments i les condicions de redistribució del programa.
